@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>MyDavaOnline</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font-family:system-ui,'Noto Sans Devanagari',sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f1f5f9;color:#0f172a;text-align:center;padding:24px}.c{max-width:440px}h1{color:#0f766e;font-size:26px;margin:0 0 8px}p{line-height:1.5}a.b{display:block;margin:10px 0;padding:14px;border-radius:12px;text-decoration:none;font-weight:600}.g{background:#0f766e;color:#fff}.o{border:1px solid #cbd5e1;color:#334155;background:#fff}</style></head><body><div class="c" id="m"><h1>MyDavaOnline</h1><p>Opening store… / स्टोर खुल रहा है…</p></div>
+<script>
+var s=location.pathname.split('/').filter(Boolean)[0]||'';
+if(!s){location.replace('/');}else{
+fetch('https://script.google.com/macros/s/AKfycbxXhOvVV0aH_Q6tvjlafRamtlva46CBgAxprnEzeTvuz9QVeq-selkZyENRTII8V-ohSQ/exec?a=get&s='+encodeURIComponent(s.toLowerCase())).then(function(r){return r.json()}).then(function(d){
+if(d.ok&&d.url){location.replace(d.url)}else{document.getElementById('m').innerHTML='<h1>Store not found</h1><p>No pharmacy uses this link yet. / यह लिंक अभी किसी स्टोर का नहीं है।</p><a class="b o" href="/">MyDavaOnline home</a>'}
+}).catch(function(){document.getElementById('m').innerHTML='<h1>No internet</h1><p>Please check your connection and try again. / इंटरनेट जांचें।</p>'});
+}
+</script></body></html>
