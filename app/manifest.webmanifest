@@ -1,6 +1,6 @@
 {
   "name": "MyDavaOnline",
-  "short_name": "MyDava",
+  "short_name": "MyDavaOnline",
   "description": "Free pharmacy webpage and counter QR",
   "start_url": "/app/",
   "scope": "/app/",
