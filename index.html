@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>MyDavaOnline — Free Pharmacy Webpage &amp; Counter QR</title>
+<link rel="canonical" href="https://mydavaonline.github.io/">
+<link rel="icon" href="/icons/icon-192.png">
 <meta name="description" content="Free pharmacy webpage with licence, pharmacist and weekly stock, plus a printable counter QR poster." />
 <style>
   *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f8fafc;color:#0f172a}
@@ -41,6 +43,7 @@
   </ol>
   <a class="btn main" href="/app/" data-en="Open app" data-hi="ऐप खोलें"></a>
   <a class="btn alt" href="/demo/" data-en="Try the demo" data-hi="डेमो देखें"></a>
+  <a class="btn alt" href="/guide/" id="guide-link" data-en="How it works" data-hi="कैसे काम करता है"></a>
   <small><a href="/about/terms.html" data-en="Terms" data-hi="शर्तें"></a> · <a href="/about/privacy.html" data-en="Privacy" data-hi="प्राइवेसी"></a></small>
   <small style="margin-top:8px" data-en="Independent free tool, not a government service. The store owner is responsible for all details shown." data-hi="स्वतंत्र मुफ्त टूल, सरकारी सेवा नहीं। जानकारी की ज़िम्मेदारी स्टोर मालिक की है।"></small>
 </main>
@@ -48,6 +51,7 @@
   function show(l){
     document.documentElement.lang=l;
     document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+    document.getElementById('guide-link').href=l==='hi'?'/hi/guide/':'/guide/';
     document.getElementById('b-en').className=l==='en'?'on':'';
     document.getElementById('b-hi').className=l==='hi'?'on':'';
     document.getElementById('pick').style.display='none';

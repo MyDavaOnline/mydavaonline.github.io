@@ -1,0 +1,12 @@
+# Guide, home, demo and legal pages can be indexed.
+# Individual store pages are kept out of search (owners share their own link).
+User-agent: *
+Allow: /$
+Allow: /guide/
+Allow: /hi/guide/
+Allow: /about/
+Allow: /demo/
+Allow: /icons/
+Disallow: /
+
+Sitemap: https://mydavaonline.github.io/sitemap.xml
