@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MyDavaOnline — Free Pharmacy Webpage &amp; Counter QR</title>
+<link rel="canonical" href="https://mydavaonline.github.io/">
+<link rel="icon" href="/icons/icon-192.png">
+<meta name="description" content="Free webpage for Indian medical stores: show licence, pharmacist and weekly medicine stock, and print a counter QR poster. English and Hindi. Works on any phone." />
+<meta property="og:type" content="website">
+<meta property="og:title" content="MyDavaOnline — Free Pharmacy Webpage & Counter QR">
+<meta property="og:description" content="Free webpage for your medical store with licence, pharmacist and stock, plus a counter QR poster.">
+<meta property="og:url" content="https://mydavaonline.github.io/">
+<meta property="og:image" content="https://mydavaonline.github.io/services/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"MyDavaOnline","url":"https://mydavaonline.github.io/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","inLanguage":["en","hi"],"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Free web app for Indian pharmacies to publish a public page with drug licence, pharmacist and weekly medicine stock, and print a counter QR poster.","audience":{"@type":"BusinessAudience","name":"Pharmacies and medical stores in India"}}]}</script>
+<script data-goatcounter="https://mydavaonline.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+  *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f8fafc;color:#0f172a}
+  main{max-width:440px;margin:0 auto;padding:32px 20px;text-align:center}
+  .top{display:flex;justify-content:flex-end;margin-bottom:16px}
+  .sw{display:inline-flex;border:1px solid #cbd5e1;border-radius:8px;overflow:hidden}
+  .sw button{border:0;background:#fff;color:#475569;font-weight:600;font-size:13px;padding:7px 12px}
+  .sw button.on{background:#1e8486;color:#fff}
+  .logo{width:56px;height:56px;margin:0 auto 16px;border-radius:14px;background:#1e8486;display:flex;align-items:center;justify-content:center}
+  h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:32px 0 8px;text-align:left}p{color:#475569;line-height:1.5;margin:0 0 8px}
+  ol{text-align:left;color:#334155;line-height:1.8;margin:20px 0;padding-left:22px}
+  a.btn,button.big{display:block;width:100%;padding:16px;border-radius:12px;font-weight:600;font-size:17px;text-decoration:none;margin-top:12px;cursor:pointer}
+  .main{background:#1e8486;color:#fff;border:0}.alt{border:1px solid #cbd5e1;color:#334155;background:#fff}
+  .sample{display:inline-block;margin-top:16px;padding:8px;color:#196b6d;font-weight:600;text-decoration:none}
+  main{min-height:100dvh}
+  .hero{padding-top:12vh}
+  details{text-align:left;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin-top:8px}
+  summary{font-weight:600;cursor:pointer}details p{margin:8px 0 0}
+  small{display:block;margin-top:28px;color:#64748b;font-size:12px}
+</style>
+</head>
+<body>
+<main id="page">
+  <div class="top"><div class="sw"><button id="b-en" onclick="setLang('en')">EN</button><button id="b-hi" onclick="setLang('hi')">हिंदी</button></div></div>
+  <div class="hero"><div class="logo"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-linecap="round"><path d="M12 5v14M5 12h14" stroke-width="3.5"/></svg></div>
+  <h1>MyDavaOnline</h1>
+  <p data-hi="फार्मेसी का मुफ्त वेबपेज + काउंटर QR पोस्टर।">Free webpage for your pharmacy + counter QR poster.</p>
+  <a class="btn main" href="/app/" data-goatcounter-click="home-make" data-hi="अपना मुफ्त पेज बनाएं">Make your free page</a>
+  <a class="sample" href="/demo/" data-goatcounter-click="home-sample" data-hi="सैंपल पेज देखें →">See a sample page →</a>
+  </div>
+
+  <small style="margin-top:48px"><a href="/services/" data-goatcounter-click="home-grow" data-hi="अपना स्टोर बढ़ाएं">Grow your store</a> · <a href="/about/terms.html" data-hi="शर्तें व प्राइवेसी">Terms &amp; privacy</a></small>
+  <small style="margin-top:6px" data-hi="MyDavaOnline · स्वतंत्र मुफ्त टूल, सरकारी सेवा नहीं।">MyDavaOnline · Independent free tool, not a government service.</small>
+</main>
+<script>
+  document.querySelectorAll('[data-hi]').forEach(function(e){e.setAttribute('data-en',e.textContent)});
+  function show(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-hi]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+    document.getElementById('b-en').className=l==='en'?'on':'';
+    document.getElementById('b-hi').className=l==='hi'?'on':'';
+  }
+  function setLang(l){try{localStorage.setItem('mdo_ui_lang',l)}catch(e){}show(l)}
+  var saved='';try{saved=localStorage.getItem('mdo_ui_lang')||''}catch(e){}
+  show(saved==='hi'?'hi':'en');
+</script>
+</body>
+</html>
