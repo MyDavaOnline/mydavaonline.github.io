@@ -8,6 +8,8 @@ Allow: /about/
 Allow: /demo/
 Allow: /services/
 Allow: /icons/
+Allow: /sitemap.xml
+Allow: /version.json
 Disallow: /
 
 Sitemap: https://mydavaonline.github.io/sitemap.xml
