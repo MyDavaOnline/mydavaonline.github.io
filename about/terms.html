@@ -145,5 +145,9 @@
   function setLang(l){try{localStorage.setItem('mdo_ui_lang',l)}catch(e){}show(l)}
   var s='en';try{s=localStorage.getItem('mdo_ui_lang')||(/^hi/i.test(navigator.language)?'hi':'en')}catch(e){}show(s);
 </script>
+<script>
+  // Hindi readers: the Privacy link jumps to the Hindi privacy heading.
+  setTimeout(function(){ if(location.hash==='#privacy' && document.body.classList.contains('hi')){ var h=document.getElementById('privacy-hi'); if(h) h.scrollIntoView(); } }, 50);
+</script>
 </body>
 </html>
