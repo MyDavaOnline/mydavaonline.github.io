@@ -6,6 +6,7 @@ Allow: /guide/
 Allow: /hi/guide/
 Allow: /about/
 Allow: /demo/
+Allow: /services/
 Allow: /icons/
 Disallow: /
 

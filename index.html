@@ -6,7 +6,21 @@
 <title>MyDavaOnline — Free Pharmacy Webpage &amp; Counter QR</title>
 <link rel="canonical" href="https://mydavaonline.github.io/">
 <link rel="icon" href="/icons/icon-192.png">
-<meta name="description" content="Free pharmacy webpage with licence, pharmacist and weekly stock, plus a printable counter QR poster." />
+<meta name="description" content="Free webpage for Indian medical stores: show licence, pharmacist and weekly medicine stock, and print a counter QR poster. English and Hindi. Works on any phone." />
+<meta property="og:type" content="website">
+<meta property="og:title" content="MyDavaOnline — Free Pharmacy Webpage & Counter QR">
+<meta property="og:description" content="Free webpage for your medical store with licence, pharmacist and stock, plus a counter QR poster.">
+<meta property="og:url" content="https://mydavaonline.github.io/">
+<meta property="og:image" content="https://mydavaonline.github.io/services/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"MyDavaOnline","url":"https://mydavaonline.github.io/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","inLanguage":["en","hi"],"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Free web app for Indian pharmacies to publish a public page with drug licence, pharmacist and weekly medicine stock, and print a counter QR poster.","audience":{"@type":"BusinessAudience","name":"Pharmacies and medical stores in India"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How can a chemist show medicine stock online for free?","acceptedAnswer":{"@type":"Answer","text":"With MyDavaOnline a chemist fills in store and pharmacist details, adds medicines with quantities, and gets a free public webpage plus a QR poster for the counter. Customers scan the QR to see the page."}},
+{"@type":"Question","name":"Is MyDavaOnline free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Making the page, updating stock and printing the QR poster are free. Paid software and marketing help is available on request."}},
+{"@type":"Question","name":"Do I need a computer?","acceptedAnswer":{"@type":"Answer","text":"No. It works on any phone browser, in English and Hindi, and can be added to the home screen like an app."}},
+{"@type":"Question","name":"Is MyDavaOnline a government service?","acceptedAnswer":{"@type":"Answer","text":"No. It is an independent free tool. Store owners enter and are responsible for their own details."}}]}]}</script>
+<script data-goatcounter="https://mydavaonline.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>
   *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f8fafc;color:#0f172a}
   main{max-width:440px;margin:0 auto;padding:32px 20px;text-align:center}
@@ -14,52 +28,64 @@
   .sw{display:inline-flex;border:1px solid #cbd5e1;border-radius:8px;overflow:hidden}
   .sw button{border:0;background:#fff;color:#475569;font-weight:600;font-size:13px;padding:7px 12px}
   .sw button.on{background:#1e8486;color:#fff}
-  .logo{width:56px;height:56px;margin:0 auto 16px;border-radius:14px;background:#1e8486;color:#fff;font-size:28px;display:flex;align-items:center;justify-content:center}
-  h1{font-size:26px;margin:0 0 8px}p{color:#475569;line-height:1.5;margin:0 0 8px}
+  .logo{width:56px;height:56px;margin:0 auto 16px;border-radius:14px;background:#1e8486;display:flex;align-items:center;justify-content:center}
+  h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:32px 0 8px;text-align:left}p{color:#475569;line-height:1.5;margin:0 0 8px}
   ol{text-align:left;color:#334155;line-height:1.8;margin:20px 0;padding-left:22px}
   a.btn,button.big{display:block;width:100%;padding:16px;border-radius:12px;font-weight:600;font-size:17px;text-decoration:none;margin-top:12px;cursor:pointer}
   .main{background:#1e8486;color:#fff;border:0}.alt{border:1px solid #cbd5e1;color:#334155;background:#fff}
+  .grow{display:flex;gap:12px;align-items:center;text-align:left;margin-top:24px;padding:12px;border:1px solid #cbd5e1;border-radius:14px;background:#fff;text-decoration:none;color:#0f172a}
+  .grow img{width:72px;height:72px;object-fit:cover;border-radius:10px;flex-shrink:0}
+  .grow b{display:block}.grow span{font-size:14px;color:#475569}
+  details{text-align:left;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin-top:8px}
+  summary{font-weight:600;cursor:pointer}details p{margin:8px 0 0}
   small{display:block;margin-top:28px;color:#64748b;font-size:12px}
-  #pick{display:none}#page{display:none}
-  [data-hi]{}
 </style>
 </head>
 <body>
-<main id="pick">
-  <h1 style="margin-top:40px">Choose language · भाषा चुनें</h1>
-  <button class="big alt" onclick="setLang('en')">English</button>
-  <button class="big alt" onclick="setLang('hi')">हिंदी</button>
-</main>
 <main id="page">
   <div class="top"><div class="sw"><button id="b-en" onclick="setLang('en')">EN</button><button id="b-hi" onclick="setLang('hi')">हिंदी</button></div></div>
-  <div class="logo"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14" stroke-width="3.5"/></svg></div>
+  <div class="logo"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-linecap="round"><path d="M12 5v14M5 12h14" stroke-width="3.5"/></svg></div>
   <h1>MyDavaOnline</h1>
-  <p data-en="Free webpage for your pharmacy + counter QR poster." data-hi="फार्मेसी का मुफ्त वेबपेज + काउंटर QR पोस्टर।"></p>
+  <p data-hi="फार्मेसी का मुफ्त वेबपेज + काउंटर QR पोस्टर।">Free webpage for your pharmacy + counter QR poster.</p>
   <ol>
-    <li data-en="Fill store, pharmacist and stock" data-hi="स्टोर, फार्मासिस्ट और स्टॉक भरें"></li>
-    <li data-en="Sign in with Google" data-hi="Google से साइन इन करें"></li>
-    <li data-en="Confirm your link" data-hi="अपना लिंक कन्फर्म करें"></li>
-    <li data-en="Print the QR poster" data-hi="QR पोस्टर प्रिंट करें"></li>
+    <li data-hi="स्टोर, फार्मासिस्ट और स्टॉक भरें">Fill store, pharmacist and stock</li>
+    <li data-hi="Google से साइन इन करें">Sign in with Google</li>
+    <li data-hi="अपना लिंक कन्फर्म करें">Confirm your link</li>
+    <li data-hi="QR पोस्टर प्रिंट करें">Print the QR poster</li>
   </ol>
-  <a class="btn main" href="/app/" data-en="Open app" data-hi="ऐप खोलें"></a>
-  <a class="btn alt" href="/demo/" data-en="Try the demo" data-hi="डेमो देखें"></a>
-  <a class="btn alt" href="/guide/" id="guide-link" data-en="How it works" data-hi="कैसे काम करता है"></a>
-  <small><a href="/about/terms.html" data-en="Terms" data-hi="शर्तें"></a> · <a href="/about/privacy.html" data-en="Privacy" data-hi="प्राइवेसी"></a></small>
-  <small style="margin-top:8px" data-en="Independent free tool, not a government service. The store owner is responsible for all details shown." data-hi="स्वतंत्र मुफ्त टूल, सरकारी सेवा नहीं। जानकारी की ज़िम्मेदारी स्टोर मालिक की है।"></small>
+  <a class="btn main" href="/app/" data-hi="ऐप खोलें">Open app</a>
+  <a class="btn alt" href="/demo/" data-hi="डेमो देखें">Try the demo</a>
+  <a class="btn alt" href="/guide/" id="guide-link" data-hi="कैसे काम करता है">How it works</a>
+
+  <a class="grow" href="/services/" data-goatcounter-click="home-grow">
+    <img src="/services/img/marketing.webp" alt="Taking a professional photo of a pharmacist for his store page" loading="lazy" width="72" height="72">
+    <span><b data-hi="अपना स्टोर बढ़ाएं →">Grow your store →</b><span data-hi="आपके स्टोर के लिए सॉफ्टवेयर और मार्केटिंग मदद।">Software made for your store and marketing help.</span></span>
+  </a>
+
+  <h2 data-hi="सवाल-जवाब">Questions</h2>
+  <details><summary data-hi="केमिस्ट मुफ्त में दवा स्टॉक ऑनलाइन कैसे दिखाए?">How can a chemist show medicine stock online for free?</summary>
+    <p data-hi="स्टोर और फार्मासिस्ट की जानकारी भरें, दवाइयां और मात्रा जोड़ें। आपको मुफ्त वेबपेज और काउंटर के लिए QR पोस्टर मिलता है। ग्राहक QR स्कैन करके पेज देखते हैं।">Fill in store and pharmacist details, add medicines with quantities, and you get a free webpage plus a QR poster for your counter. Customers scan the QR to see your page.</p></details>
+  <details><summary data-hi="क्या यह मुफ्त है?">Is it free?</summary>
+    <p data-hi="हां। पेज बनाना, स्टॉक अपडेट करना और QR प्रिंट करना मुफ्त है। सॉफ्टवेयर और मार्केटिंग की पेड मदद अनुरोध पर मिलती है।">Yes. Making the page, updating stock and printing the QR are free. Paid software and marketing help is available on request.</p></details>
+  <details><summary data-hi="क्या कंप्यूटर चाहिए?">Do I need a computer?</summary>
+    <p data-hi="नहीं। किसी भी फोन पर हिंदी या English में चलता है, और होम स्क्रीन पर ऐप की तरह जोड़ सकते हैं।">No. It works on any phone, in English or Hindi, and you can add it to your home screen like an app.</p></details>
+  <details><summary data-hi="क्या यह सरकारी सेवा है?">Is this a government service?</summary>
+    <p data-hi="नहीं। यह एक स्वतंत्र मुफ्त टूल है। जानकारी स्टोर मालिक खुद भरते हैं और उसकी ज़िम्मेदारी उनकी है।">No. It is an independent free tool. Store owners enter their own details and are responsible for them.</p></details>
+
+  <small><span data-hi="MyDavaOnline · स्वतंत्र मुफ्त टूल, सरकारी सेवा नहीं।">MyDavaOnline · Independent free tool, not a government service.</span> <a href="/about/terms.html" data-hi="शर्तें व अस्वीकरण">Terms &amp; disclaimer</a> · <a href="/about/privacy.html" data-hi="प्राइवेसी">Privacy</a></small>
 </main>
 <script>
+  document.querySelectorAll('[data-hi]').forEach(function(e){e.setAttribute('data-en',e.textContent)});
   function show(l){
     document.documentElement.lang=l;
-    document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+    document.querySelectorAll('[data-hi]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
     document.getElementById('guide-link').href=l==='hi'?'/hi/guide/':'/guide/';
     document.getElementById('b-en').className=l==='en'?'on':'';
     document.getElementById('b-hi').className=l==='hi'?'on':'';
-    document.getElementById('pick').style.display='none';
-    document.getElementById('page').style.display='block';
   }
   function setLang(l){try{localStorage.setItem('mdo_ui_lang',l)}catch(e){}show(l)}
   var saved='';try{saved=localStorage.getItem('mdo_ui_lang')||''}catch(e){}
-  if(saved==='en'||saved==='hi')show(saved);else document.getElementById('pick').style.display='block';
+  show(saved==='hi'?'hi':'en');
 </script>
 </body>
 </html>

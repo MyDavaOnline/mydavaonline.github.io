@@ -28,7 +28,7 @@ Works on any phone. It's in English and हिंदी, and you can add it to y
 
 ## What it costs
 
-The webpage and QR are free. Optional paid help (your own domain, setup and other services) starts from ₹500 + GST. Use *Contact us* in the app menu.
+The webpage and QR are free. Want more? See [Grow your store](https://mydavaonline.github.io/services/): software made for your store and marketing help. Every store is different, so we share a price before any work.
 
 ## Terms and privacy
 
