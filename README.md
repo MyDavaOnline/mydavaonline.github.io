@@ -5,6 +5,7 @@
 - **Open the app:** https://mydavaonline.github.io/app/
 - **Try the demo (no sign-in):** https://mydavaonline.github.io/demo/
 - **Step-by-step guide:** https://mydavaonline.github.io/guide/ · [हिंदी गाइड](https://mydavaonline.github.io/hi/guide/)
+- **Grow your store (software & marketing):** https://mydavaonline.github.io/services/
 
 ## Why chemists are asking for this
 
@@ -28,13 +29,20 @@ Works on any phone. It's in English and हिंदी, and you can add it to y
 
 ## What it costs
 
-The webpage and QR are free. Want more? See [Grow your store](https://mydavaonline.github.io/services/): software made for your store and marketing help. Every store is different, so we share a price before any work.
+The webpage and QR are free.
+
+## Grow your store
+
+Want more than the free page? See **[Grow your store](https://mydavaonline.github.io/services/)**:
+
+- **Software made for your store:** works with the billing software you already use, so the stock on your page updates on its own (small one-time setup cost).
+- **Marketing for your store:** professional pharmacist photo, Google Maps listing, WhatsApp and Instagram posts, posters.
+
+Every store is different, so we share a price before any work starts.
 
 ## Terms and privacy
 
-- [Terms & disclaimer](https://mydavaonline.github.io/about/terms.html)
-- [Privacy](https://mydavaonline.github.io/about/privacy.html)
+- [Terms, disclaimer & privacy](https://mydavaonline.github.io/about/terms.html)
 
 **Disclaimer:** MyDavaOnline is an independent free tool and not a government service. All details on a store page are entered by the store owner and are not verified by MyDavaOnline. Nothing on the site is medical advice.
 
-Made by Pankaj Kukreti, Yamunanagar, India.

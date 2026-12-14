@@ -33,9 +33,11 @@
   ol{text-align:left;color:#334155;line-height:1.8;margin:20px 0;padding-left:22px}
   a.btn,button.big{display:block;width:100%;padding:16px;border-radius:12px;font-weight:600;font-size:17px;text-decoration:none;margin-top:12px;cursor:pointer}
   .main{background:#1e8486;color:#fff;border:0}.alt{border:1px solid #cbd5e1;color:#334155;background:#fff}
-  .grow{display:flex;gap:12px;align-items:center;text-align:left;margin-top:24px;padding:12px;border:1px solid #cbd5e1;border-radius:14px;background:#fff;text-decoration:none;color:#0f172a}
-  .grow img{width:72px;height:72px;object-fit:cover;border-radius:10px;flex-shrink:0}
-  .grow b{display:block}.grow span{font-size:14px;color:#475569}
+  .sample{display:inline-block;margin-top:16px;padding:8px;color:#196b6d;font-weight:600;text-decoration:none}
+  .below{margin-top:40vh}
+  @media(min-height:800px){.below{margin-top:30vh}}
+  main{min-height:100dvh}
+  .hero{padding-top:12vh}
   details{text-align:left;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin-top:8px}
   summary{font-weight:600;cursor:pointer}details p{margin:8px 0 0}
   small{display:block;margin-top:28px;color:#64748b;font-size:12px}
@@ -44,24 +46,14 @@
 <body>
 <main id="page">
   <div class="top"><div class="sw"><button id="b-en" onclick="setLang('en')">EN</button><button id="b-hi" onclick="setLang('hi')">हिंदी</button></div></div>
-  <div class="logo"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-linecap="round"><path d="M12 5v14M5 12h14" stroke-width="3.5"/></svg></div>
+  <div class="hero"><div class="logo"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-linecap="round"><path d="M12 5v14M5 12h14" stroke-width="3.5"/></svg></div>
   <h1>MyDavaOnline</h1>
   <p data-hi="फार्मेसी का मुफ्त वेबपेज + काउंटर QR पोस्टर।">Free webpage for your pharmacy + counter QR poster.</p>
-  <ol>
-    <li data-hi="स्टोर, फार्मासिस्ट और स्टॉक भरें">Fill store, pharmacist and stock</li>
-    <li data-hi="Google से साइन इन करें">Sign in with Google</li>
-    <li data-hi="अपना लिंक कन्फर्म करें">Confirm your link</li>
-    <li data-hi="QR पोस्टर प्रिंट करें">Print the QR poster</li>
-  </ol>
-  <a class="btn main" href="/app/" data-hi="ऐप खोलें">Open app</a>
-  <a class="btn alt" href="/demo/" data-hi="डेमो देखें">Try the demo</a>
-  <a class="btn alt" href="/guide/" id="guide-link" data-hi="कैसे काम करता है">How it works</a>
+  <a class="btn main" href="/app/" data-goatcounter-click="home-make" data-hi="अपना मुफ्त पेज बनाएं">Make your free page</a>
+  <a class="sample" href="/demo/" data-goatcounter-click="home-sample" data-hi="सैंपल पेज देखें →">See a sample page →</a>
+  </div>
 
-  <a class="grow" href="/services/" data-goatcounter-click="home-grow">
-    <img src="/services/img/marketing.webp" alt="Taking a professional photo of a pharmacist for his store page" loading="lazy" width="72" height="72">
-    <span><b data-hi="अपना स्टोर बढ़ाएं →">Grow your store →</b><span data-hi="आपके स्टोर के लिए सॉफ्टवेयर और मार्केटिंग मदद।">Software made for your store and marketing help.</span></span>
-  </a>
-
+  <div class="below">
   <h2 data-hi="सवाल-जवाब">Questions</h2>
   <details><summary data-hi="केमिस्ट मुफ्त में दवा स्टॉक ऑनलाइन कैसे दिखाए?">How can a chemist show medicine stock online for free?</summary>
     <p data-hi="स्टोर और फार्मासिस्ट की जानकारी भरें, दवाइयां और मात्रा जोड़ें। आपको मुफ्त वेबपेज और काउंटर के लिए QR पोस्टर मिलता है। ग्राहक QR स्कैन करके पेज देखते हैं।">Fill in store and pharmacist details, add medicines with quantities, and you get a free webpage plus a QR poster for your counter. Customers scan the QR to see your page.</p></details>
@@ -72,14 +64,15 @@
   <details><summary data-hi="क्या यह सरकारी सेवा है?">Is this a government service?</summary>
     <p data-hi="नहीं। यह एक स्वतंत्र मुफ्त टूल है। जानकारी स्टोर मालिक खुद भरते हैं और उसकी ज़िम्मेदारी उनकी है।">No. It is an independent free tool. Store owners enter their own details and are responsible for them.</p></details>
 
-  <small><span data-hi="MyDavaOnline · स्वतंत्र मुफ्त टूल, सरकारी सेवा नहीं।">MyDavaOnline · Independent free tool, not a government service.</span> <a href="/about/terms.html" data-hi="शर्तें व अस्वीकरण">Terms &amp; disclaimer</a> · <a href="/about/privacy.html" data-hi="प्राइवेसी">Privacy</a></small>
+  </div>
+  <small><a href="/services/" data-goatcounter-click="home-grow" data-hi="अपना स्टोर बढ़ाएं">Grow your store</a> · <a href="/about/terms.html" data-hi="शर्तें व प्राइवेसी">Terms &amp; privacy</a></small>
+  <small style="margin-top:6px" data-hi="MyDavaOnline · स्वतंत्र मुफ्त टूल, सरकारी सेवा नहीं।">MyDavaOnline · Independent free tool, not a government service.</small>
 </main>
 <script>
   document.querySelectorAll('[data-hi]').forEach(function(e){e.setAttribute('data-en',e.textContent)});
   function show(l){
     document.documentElement.lang=l;
     document.querySelectorAll('[data-hi]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
-    document.getElementById('guide-link').href=l==='hi'?'/hi/guide/':'/guide/';
     document.getElementById('b-en').className=l==='en'?'on':'';
     document.getElementById('b-hi').className=l==='hi'?'on':'';
   }
